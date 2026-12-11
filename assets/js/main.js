@@ -3,15 +3,15 @@
   var meta = {
     en: {
       title: "Borja Rodrigo Garrido · Data Science",
-      description: "Data Science graduate (UPV, 2026) based in Valencia. ETL and BI experience at Minsait (Indra) and an explainable machine learning thesis on 2.6M Spanish Labour Force Survey records."
+      description: "Data Science graduate (UPV, 2026) based in Valencia, with hands-on experience in ETL pipelines, BI dashboards and explainable machine learning in Python."
     },
     va: {
       title: "Borja Rodrigo Garrido · Ciència de Dades",
-      description: "Graduat en Ciència de Dades (UPV, 2026) a València. Experiència en ETL i BI a Minsait (Indra) i un TFG de machine learning explicable sobre 2,6 milions de registres de l'EPA."
+      description: "Graduat en Ciència de Dades (UPV, 2026) a València, amb experiència pràctica en processos ETL, quadros de comandament de BI i machine learning explicable en Python."
     },
     es: {
       title: "Borja Rodrigo Garrido · Ciencia de Datos",
-      description: "Graduado en Ciencia de Datos (UPV, 2026) en Valencia. Experiencia en ETL y BI en Minsait (Indra) y un TFG de machine learning explicable sobre 2,6 millones de registros de la EPA."
+      description: "Graduado en Ciencia de Datos (UPV, 2026) en Valencia, con experiencia práctica en procesos ETL, cuadros de mando de BI y machine learning explicable en Python."
     }
   };
 

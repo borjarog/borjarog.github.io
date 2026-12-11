@@ -101,6 +101,8 @@ p { margin: 0; }
   display: inline-flex; border: 1px solid var(--line); border-radius: 999px; padding: 3px;
   background: var(--surface);
 }
+.lang { align-items: center; }
+.lang-icon { width: 16px; height: 16px; margin: 0 2px 0 7px; color: var(--muted); flex: none; }
 .lang button {
   font: inherit; font-size: 13px; font-weight: 600; letter-spacing: .02em;
   border: 0; background: none; color: var(--muted); padding: 4px 10px; border-radius: 999px; cursor: pointer;
@@ -272,4 +274,12 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 @media print {
   .nav, .actions, .skip { display: none; }
   body { background: #fff; }
+}
+
+/* Very narrow phones: keep brand, language switch and theme toggle on one row */
+@media (max-width: 380px) {
+  .wrap { width: calc(100% - 32px); }
+  .nav .wrap { gap: 8px; }
+  .lang button { padding: 4px 7px; }
+  .lang-icon { margin: 0 0 0 5px; }
 }
