@@ -1,3 +1,355 @@
----
-layout: resume
----
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Borja Rodrigo Garrido · Data Science</title>
+  <meta name="description" content="Data Science graduate (UPV, 2026) based in Valencia. ETL and BI experience at Minsait (Indra) and an explainable machine learning thesis on 2.6M Spanish Labour Force Survey records.">
+  <meta name="author" content="Borja Rodrigo Garrido">
+  <link rel="canonical" href="https://borjarog.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://borjarog.github.io/">
+  <meta property="og:title" content="Borja Rodrigo Garrido · Data Science">
+  <meta property="og:description" content="Data pipelines, BI dashboards and explainable machine learning. Based in Valencia, open to junior data roles.">
+  <meta property="og:image" content="https://borjarog.github.io/assets/img/avatar.jpg">
+  <meta name="theme-color" content="#f7f7f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1012" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script>
+    // Choose language before first paint to avoid a flash of the wrong text.
+    (function () {
+      var saved = null;
+      var q = /[?&]lang=(en|es)\b/.exec(location.search);
+      try { saved = localStorage.getItem("lang"); } catch (e) {}
+      if (q) saved = q[1];
+      var nav = (navigator.language || "en").toLowerCase();
+      var lang = saved || (nav.indexOf("es") === 0 || nav.indexOf("ca") === 0 ? "es" : "en");
+      document.documentElement.lang = lang;
+    })();
+  </script>
+</head>
+<body>
+  <!-- Icon sprite -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.1.79-.25.79-.56v-2c-3.2.7-3.87-1.37-3.87-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.76 2.69 1.25 3.35.96.1-.74.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h15A1.5 1.5 0 0 1 21 6.5v11a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5v-11Zm0 .5 9 6 9-6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7m0 0H8m9 0v9"/></symbol>
+  </svg>
+
+  <a class="skip" href="#main"><span data-l="en">Skip to content</span><span data-l="es">Saltar al contenido</span></a>
+
+  <header class="nav" id="nav">
+    <div class="wrap">
+      <a class="brand" href="#top">Borja Rodrigo<span>.</span></a>
+      <ul class="nav-links">
+        <li><a href="#projects"><span data-l="en">Projects</span><span data-l="es">Proyectos</span></a></li>
+        <li><a href="#experience"><span data-l="en">Experience</span><span data-l="es">Experiencia</span></a></li>
+        <li><a href="#education"><span data-l="en">Education</span><span data-l="es">Formación</span></a></li>
+        <li><a href="#skills"><span data-l="en">Skills</span><span data-l="es">Habilidades</span></a></li>
+        <li><a href="#contact"><span data-l="en">Contact</span><span data-l="es">Contacto</span></a></li>
+      </ul>
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+        <button type="button" data-set-lang="es" aria-pressed="false">ES</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== Hero ===== -->
+    <div class="hero" id="top">
+      <div class="wrap">
+        <div>
+          <p class="eyebrow"><span data-l="en">Data Science graduate · Valencia, Spain</span><span data-l="es">Graduado en Ciencia de Datos · Valencia</span></p>
+          <h1><span data-l="en">Hi, I'm Borja.</span><span data-l="es">Hola, soy Borja.</span></h1>
+          <p class="lead" data-l="en">Data Science graduate (UPV, 2026) with hands-on experience building <strong>ETL processes and BI dashboards</strong> for the public sector at <strong>Minsait (Indra)</strong>, and an <strong>explainable machine learning thesis</strong> on 2.6M Spanish Labour Force Survey records.</p>
+          <p class="lead" data-l="es">Graduado en Ciencia de Datos (UPV, 2026), con experiencia en <strong>procesos ETL y cuadros de mando de BI</strong> para el sector público en <strong>Minsait (Indra)</strong> y un <strong>TFG de machine learning explicable</strong> sobre 2,6 millones de registros de la EPA.</p>
+          <p class="status"><span class="dot" aria-hidden="true"></span>
+            <span data-l="en">Open to junior Data Scientist, Data Analyst and Data Engineer roles · Valencia or remote</span>
+            <span data-l="es">Busco puesto junior de Data Scientist, Data Analyst o Data Engineer · Valencia o remoto</span>
+          </p>
+          <div class="actions">
+            <a class="btn primary" href="cv/BorjaRodrigoGarrido_CV_EN.pdf" data-l="en" download><svg aria-hidden="true"><use href="#i-download"/></svg>Download CV</a>
+            <a class="btn primary" href="cv/BorjaRodrigoGarrido_CV_ES.pdf" data-l="es" download><svg aria-hidden="true"><use href="#i-download"/></svg>Descargar CV</a>
+            <a class="btn" href="mailto:borja.rodrigogarrido16@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg><span data-l="en">Email me</span><span data-l="es">Escríbeme</span></a>
+            <a class="btn icon-btn" href="https://github.com/borjarog" aria-label="GitHub"><svg aria-hidden="true"><use href="#i-github"/></svg></a>
+            <a class="btn icon-btn" href="https://www.linkedin.com/in/borja-rodrigo-garrido-510018262" aria-label="LinkedIn"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a>
+          </div>
+        </div>
+        <img class="avatar" src="assets/img/avatar.jpg" width="220" height="220" alt="Borja Rodrigo Garrido">
+      </div>
+    </div>
+
+    <!-- ===== Projects ===== -->
+    <section id="projects">
+      <div class="wrap">
+        <div class="section-head">
+          <h2><span data-l="en">Selected projects</span><span data-l="es">Proyectos destacados</span></h2>
+          <p><a href="https://github.com/borjarog"><span data-l="en">All repositories on GitHub</span><span data-l="es">Todos los repositorios en GitHub</span></a></p>
+        </div>
+
+        <!-- Featured: thesis -->
+        <article class="card featured">
+          <div class="body">
+            <p class="kicker"><span data-l="en">Bachelor's thesis · 9.5/10 · co-supervised by Minsait</span><span data-l="es">TFG · 9,5/10 · codirigido por Minsait</span></p>
+            <h3><span data-l="en">Explainable ML for Spain's labour market</span><span data-l="es">Machine learning explicable sobre el mercado laboral</span></h3>
+            <p data-l="en">Can survey data tell who is underemployed? <strong>Demographics alone barely help, but job characteristics do</strong>: adding them raised PR-AUC from 0.16 to 0.48, with working hours, part-time status and job tenure as the main drivers according to SHAP.</p>
+            <p data-l="es">¿Se puede detectar quién está subempleado con los datos de la encuesta? <strong>La demografía apenas ayuda, pero las características del puesto sí</strong>: al añadirlas, el PR-AUC pasa de 0,16 a 0,48, con las horas trabajadas, la jornada parcial y la antigüedad como factores principales según SHAP.</p>
+            <div class="stats">
+              <div class="stat"><b data-l="en">2.6M</b><b data-l="es">2,6 M</b><span data-l="en">Labour Force Survey (EPA) records</span><span data-l="es">registros de la EPA</span></div>
+              <div class="stat"><b data-l="en">0.90</b><b data-l="es">0,90</b><span>ROC-AUC</span></div>
+              <div class="stat"><b>2025</b><span data-l="en">held-out test year (temporal split)</span><span data-l="es">año de test (partición temporal)</span></div>
+            </div>
+            <p data-l="en">Reproducible pipeline comparing logistic regression, Random Forest and LightGBM. Class imbalance handled with class weights, PR-AUC model selection and F1-tuned thresholds.</p>
+            <p data-l="es">Pipeline reproducible que compara regresión logística, Random Forest y LightGBM. El desbalance se trata con pesos de clase, selección de modelos por PR-AUC y umbrales ajustados por F1.</p>
+            <ul class="chips"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>LightGBM</li><li>SHAP</li></ul>
+            <a class="link-arrow" href="https://github.com/borjarog/TFG-GCD-borjarog"><span data-l="en">View the code on GitHub</span><span data-l="es">Ver el código en GitHub</span><svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+          </div>
+
+          <figure class="viz" style="margin:0">
+            <h4><span data-l="en">Detecting underemployment: PR-AUC on 2025 test data</span><span data-l="es">Detección del subempleo: PR-AUC en el test de 2025</span></h4>
+            <svg class="chart" viewBox="0 0 440 232" role="img" aria-labelledby="chart-desc">
+              <desc id="chart-desc">PR-AUC: baseline 0.07, demographics only 0.16, demographics plus job characteristics 0.48.</desc>
+              <line class="grid" x1="200" y1="0" x2="200" y2="206" stroke-dasharray="3 4"/>
+              <line class="grid" x1="400" y1="0" x2="400" y2="206" stroke-dasharray="3 4"/>
+              <line class="axis" x1="0.5" y1="0" x2="0.5" y2="206"/>
+              <g class="row">
+                <title>Baseline / Línea base: 0.07</title>
+                <text class="lbl" x="8" y="22"><tspan data-l="en">Baseline (share of positives)</tspan><tspan data-l="es">Línea base (proporción de positivos)</tspan></text>
+                <path class="bar" d="M1 32h51a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H1z"/>
+                <text class="val" x="64" y="50"><tspan data-l="en">0.07</tspan><tspan data-l="es">0,07</tspan></text>
+              </g>
+              <g class="row">
+                <title>Demographics only / Solo demografía: 0.16</title>
+                <text class="lbl" x="8" y="94"><tspan data-l="en">Demographics only</tspan><tspan data-l="es">Solo demografía</tspan></text>
+                <path class="bar" d="M1 104h123a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H1z"/>
+                <text class="val" x="136" y="122"><tspan data-l="en">0.16</tspan><tspan data-l="es">0,16</tspan></text>
+              </g>
+              <g class="row">
+                <title>+ Job characteristics / + Características del puesto: 0.48</title>
+                <text class="lbl" x="8" y="166"><tspan data-l="en">+ Job characteristics</tspan><tspan data-l="es">+ Características del puesto</tspan></text>
+                <path class="bar hl" d="M1 176h379a4 4 0 0 1 4 4v16a4 4 0 0 1-4 4H1z"/>
+                <text class="val" x="392" y="194"><tspan data-l="en">0.48</tspan><tspan data-l="es">0,48</tspan></text>
+              </g>
+              <text class="tick" x="0" y="226">0</text>
+              <text class="tick" x="200" y="226" text-anchor="middle"><tspan data-l="en">0.25</tspan><tspan data-l="es">0,25</tspan></text>
+              <text class="tick" x="400" y="226" text-anchor="middle"><tspan data-l="en">0.50</tspan><tspan data-l="es">0,50</tspan></text>
+            </svg>
+            <table class="sr-only">
+              <caption>PR-AUC</caption>
+              <tr><th scope="row">Baseline</th><td>0.07</td></tr>
+              <tr><th scope="row">Demographics only</th><td>0.16</td></tr>
+              <tr><th scope="row">+ Job characteristics</th><td>0.48</td></tr>
+            </table>
+            <figcaption class="note">
+              <span data-l="en">LightGBM on employed people. PR-AUC suits rare classes: a random guess scores the share of underemployed workers (0.07).</span>
+              <span data-l="es">LightGBM sobre personas ocupadas. El PR-AUC es adecuado para clases poco frecuentes: un modelo al azar obtiene la proporción de subempleados (0,07).</span>
+            </figcaption>
+          </figure>
+        </article>
+
+        <!-- Project grid -->
+        <div class="grid">
+          <article class="card project">
+            <div class="media"><img src="assets/img/projects/valencia-housing.jpg" width="1200" height="750" alt="Tableau dashboard: Real Estate Market Analysis in Valencia, with KPIs, a map of listings and charts by neighbourhood and number of rooms"></div>
+            <div class="body">
+              <div>
+                <h3><span data-l="en">Valencia Housing Market Visualization</span><span data-l="es">Valencia Housing: mercado inmobiliario de Valencia</span></h3>
+                <p class="sub"><span data-l="en">EDA &amp; visualization</span><span data-l="es">EDA y visualización</span></p>
+              </div>
+              <p data-l="en">Analyzed 33,000+ Idealista listings with Python and built an interactive Tableau dashboard. Found a price premium in the old city centre and near metro stations, and grouped neighbourhoods into exclusive, emerging and affordable areas.</p>
+              <p data-l="es">Analicé más de 33.000 anuncios de Idealista con Python y construí un dashboard interactivo en Tableau. Encontré una prima de precio en el centro histórico y cerca del metro, y agrupé los barrios en zonas exclusivas, emergentes y asequibles.</p>
+              <div class="foot">
+                <ul class="chips"><li>Python</li><li>Tableau</li><li>R</li></ul>
+                <a class="link-arrow" href="https://github.com/borjarog/valencia-housing-visualization">GitHub<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="media"><img src="assets/img/projects/menorca.jpg" width="1200" height="750" alt="Map of Menorca showing selected habitat cells and ecological corridors for four species"></div>
+            <div class="body">
+              <div>
+                <h3><span data-l="en">Biodiversity Conservation Optimization: Menorca</span><span data-l="es">Conservación de la biodiversidad: Menorca</span></h3>
+                <p class="sub"><span data-l="en">Optimization &amp; geospatial analysis</span><span data-l="es">Optimización y análisis geoespacial</span></p>
+              </div>
+              <p data-l="en">Budget-constrained habitat and corridor model for four species. Iterated from an intractable MIP to a Dijkstra-pruned CP-SAT model that solves the full island in seconds, benchmarking HiGHS, SCIP, CBC and CP-SAT.</p>
+              <p data-l="es">Modelo de hábitats y corredores para cuatro especies con presupuesto limitado. Pasé de un MIP inabordable a un modelo CP-SAT con poda del grafo mediante Dijkstra que resuelve la isla completa en segundos, comparando HiGHS, SCIP, CBC y CP-SAT.</p>
+              <div class="foot">
+                <ul class="chips"><li>Python</li><li>OR-Tools</li><li>NetworkX</li><li>QGIS</li></ul>
+                <a class="link-arrow" href="https://github.com/borjarog/biodiversity-conservation-menorca">GitHub<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="media"><img src="assets/img/projects/tennis.jpg" width="1200" height="750" alt="PCA of ATP players highlighting Federer, Nadal, Djokovic and other well-known players, with Isner and Karlovic apart as serve-dominant players"></div>
+            <div class="body">
+              <div>
+                <h3>Game, Set &amp; Data</h3>
+                <p class="sub"><span data-l="en">Tennis performance analysis</span><span data-l="es">Rendimiento en el tenis</span></p>
+              </div>
+              <p data-l="en">Integrated ATP match data (2000–2023) in R. PCA and K-means identified three player profiles (all-round, serve-dominant, low-performance) and surface specialists; built two interactive Shiny apps.</p>
+              <p data-l="es">Integré datos de partidos de la ATP (2000–2023) en R. Con PCA y K-means identifiqué tres perfiles de jugador (completo, dominante al saque y de bajo rendimiento) y especialistas por superficie; construí dos apps interactivas en Shiny.</p>
+              <div class="foot">
+                <ul class="chips"><li>R</li><li>Shiny</li><li>PCA</li><li>K-means</li></ul>
+                <a class="link-arrow" href="https://github.com/borjarog/game-set-data">GitHub<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="card project">
+            <div class="media"><img src="assets/img/projects/pokemon.jpg" width="1200" height="750" alt="SHAP summary plot of the legendary Pokémon classifier: growth rate, speed, HP and special attack have the most impact"></div>
+            <div class="body">
+              <div>
+                <h3>Catch 'Em All with Data</h3>
+                <p class="sub"><span data-l="en">Exploratory analysis &amp; classification</span><span data-l="es">Análisis exploratorio y clasificación</span></p>
+              </div>
+              <p data-l="en">Explored 1,025 Pokémon across nine generations with PCA and clustering. Predicted legendary status from battle stats, size and growth rate (ROC-AUC 0.96–0.98) and flagged the data leakage that game-design variables would introduce.</p>
+              <p data-l="es">Exploré 1.025 Pokémon de nueve generaciones con PCA y clustering. Predije si un Pokémon es legendario con sus estadísticas de combate, su tamaño y su ritmo de crecimiento (ROC-AUC de 0,96 a 0,98) y detecté la fuga de datos que introducirían las variables de diseño del juego.</p>
+              <div class="foot">
+                <ul class="chips"><li>Python</li><li>scikit-learn</li><li>XGBoost</li><li>SHAP</li></ul>
+                <a class="link-arrow" href="https://github.com/borjarog/catch-em-all-data">GitHub<svg width="16" height="16" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Experience ===== -->
+    <section id="experience">
+      <div class="wrap">
+        <div class="section-head"><h2><span data-l="en">Experience</span><span data-l="es">Experiencia</span></h2></div>
+        <div class="card">
+          <article class="entry">
+            <img class="logo" src="assets/img/logos/minsait.png" width="56" height="56" alt="Minsait">
+            <div>
+              <div class="entry-head">
+                <div>
+                  <h3>Minsait (Indra)</h3>
+                  <p class="role" style="margin:2px 0 0"><span data-l="en">Data &amp; BI Analyst Intern</span><span data-l="es">Data &amp; BI Analyst (prácticas)</span></p>
+                </div>
+                <p class="meta" style="margin:0"><span data-l="en">Apr – Jul 2026 · Valencia</span><span data-l="es">abr. – jul. 2026 · Valencia</span></p>
+              </div>
+              <ul class="points" data-l="en">
+                <li><strong>Data engineering:</strong> built ETL processes with SQL and Pentaho to move data from legacy public-sector systems into a Data Warehouse, adding validation and standardization rules to clean noisy, inconsistent source tables.</li>
+                <li><strong>Business intelligence:</strong> developed dashboards and reports in IBM Cognos Analytics for Public Administration clients, working with the team to redefine KPIs when the requested metrics did not match the available data.</li>
+              </ul>
+              <ul class="points" data-l="es">
+                <li><strong>Ingeniería de datos:</strong> desarrollé procesos ETL con SQL y Pentaho para llevar datos de sistemas heredados de la Administración Pública a un Data Warehouse, con reglas de validación y estandarización para depurar tablas con ruido e inconsistencias.</li>
+                <li><strong>Business Intelligence:</strong> desarrollé cuadros de mando e informes en IBM Cognos Analytics para clientes de la Administración Pública y, con el equipo, redefiní KPIs cuando las métricas pedidas no encajaban con los datos disponibles.</li>
+              </ul>
+              <ul class="chips"><li>SQL</li><li>Pentaho</li><li>Data Warehouse</li><li>IBM Cognos Analytics</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Education ===== -->
+    <section id="education">
+      <div class="wrap">
+        <div class="section-head"><h2><span data-l="en">Education</span><span data-l="es">Formación</span></h2></div>
+        <div class="card">
+          <article class="entry">
+            <img class="logo" src="assets/img/logos/upv.png" width="56" height="56" alt="UPV">
+            <div>
+              <div class="entry-head">
+                <h3><a href="https://www.upv.es/titulaciones/GCD/index-es.html"><span data-l="en">BSc in Data Science</span><span data-l="es">Grado en Ciencia de Datos</span></a></h3>
+                <p class="meta" style="margin:0"><span data-l="en">Sep 2022 – Sep 2026</span><span data-l="es">sept. 2022 – sept. 2026</span></p>
+              </div>
+              <p>Universitat Politècnica de València · <span data-l="en">Bachelor's thesis graded 9.5/10</span><span data-l="es">TFG con un 9,5/10</span></p>
+            </div>
+          </article>
+          <article class="entry">
+            <img class="logo" src="assets/img/logos/deeplearning-ai.jpg" width="56" height="56" alt="DeepLearning.AI">
+            <div>
+              <div class="entry-head">
+                <h3><a href="https://www.coursera.org/professional-certificates/data-engineering">Data Engineering Professional Certificate</a></h3>
+                <p class="meta" style="margin:0"><span data-l="en">Aug 2025</span><span data-l="es">ago. 2025</span></p>
+              </div>
+              <p>DeepLearning.AI · AWS, Apache Spark</p>
+            </div>
+          </article>
+          <article class="entry">
+            <img class="logo" src="assets/img/logos/deeplearning-ai.jpg" width="56" height="56" alt="DeepLearning.AI">
+            <div>
+              <div class="entry-head">
+                <h3><a href="https://www.coursera.org/specializations/machine-learning-introduction">Machine Learning Specialization</a></h3>
+                <p class="meta" style="margin:0"><span data-l="en">Aug 2024</span><span data-l="es">ago. 2024</span></p>
+              </div>
+              <p>DeepLearning.AI</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Skills ===== -->
+    <section id="skills">
+      <div class="wrap">
+        <div class="section-head"><h2><span data-l="en">Skills</span><span data-l="es">Habilidades técnicas</span></h2></div>
+        <div class="skills">
+          <div class="card skill">
+            <h3><span data-l="en">Programming Languages</span><span data-l="es">Lenguajes de programación</span></h3>
+            <ul class="chips"><li>Python</li><li>SQL</li><li>R</li></ul>
+          </div>
+          <div class="card skill">
+            <h3><span data-l="en">Data &amp; Machine Learning</span><span data-l="es">Datos y machine learning</span></h3>
+            <ul class="chips"><li>pandas</li><li>NumPy</li><li>scikit-learn</li><li>LightGBM</li><li>SHAP</li></ul>
+          </div>
+          <div class="card skill">
+            <h3><span data-l="en">Methods</span><span data-l="es">Métodos</span></h3>
+            <ul class="chips" data-l="en"><li>Regression</li><li>Classification</li><li>Clustering</li><li>PCA</li><li>Imbalanced learning</li><li>Model calibration</li><li>Explainability</li></ul>
+            <ul class="chips" data-l="es"><li>Regresión</li><li>Clasificación</li><li>Clustering</li><li>PCA</li><li>Clases desbalanceadas</li><li>Calibración de modelos</li><li>Explicabilidad</li></ul>
+          </div>
+          <div class="card skill">
+            <h3><span data-l="en">BI &amp; Visualization</span><span data-l="es">BI y visualización</span></h3>
+            <ul class="chips"><li>Power BI</li><li>Tableau</li><li>IBM Cognos Analytics</li><li>Excel</li></ul>
+          </div>
+          <div class="card skill" style="grid-column: 1 / -1">
+            <h3><span data-l="en">Data Engineering &amp; Tools</span><span data-l="es">Ingeniería de datos</span></h3>
+            <ul class="chips" data-l="en"><li>Pentaho (ETL)</li><li>Data Warehousing (dimensional modeling)</li><li>AWS</li><li>Docker</li><li>Git</li></ul>
+            <ul class="chips" data-l="es"><li>Pentaho (ETL)</li><li>Data Warehousing (modelado dimensional)</li><li>AWS</li><li>Docker</li><li>Git</li></ul>
+          </div>
+        </div>
+
+        <div class="langs">
+          <div class="card lang-card"><b><span data-l="en">English</span><span data-l="es">Inglés</span></b><span data-l="en">C1 Advanced · Cambridge English (Jun 2022)</span><span data-l="es">C1 · Cambridge English: Advanced (jun. 2022)</span></div>
+          <div class="card lang-card"><b><span data-l="en">Valencian</span><span data-l="es">Valenciano</span></b><span data-l="en">Native · C1 Certification, JQCV (Oct 2024)</span><span data-l="es">Nativo · certificado C1, JQCV (oct. 2024)</span></div>
+          <div class="card lang-card"><b><span data-l="en">Spanish</span><span data-l="es">Español</span></b><span data-l="en">Native</span><span data-l="es">Nativo</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section id="contact">
+      <div class="wrap">
+        <div class="card contact">
+          <h2><span data-l="en">Let's talk</span><span data-l="es">Hablemos</span></h2>
+          <p data-l="en">I'm available to start right away, in Valencia or remotely. Email is the quickest way to reach me.</p>
+          <p data-l="es">Tengo disponibilidad inmediata, en Valencia o en remoto. La forma más rápida de contactarme es por correo.</p>
+          <div class="actions">
+            <a class="btn primary" href="mailto:borja.rodrigogarrido16@gmail.com"><svg aria-hidden="true"><use href="#i-mail"/></svg>borja.rodrigogarrido16@gmail.com</a>
+            <a class="btn" href="https://www.linkedin.com/in/borja-rodrigo-garrido-510018262"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>LinkedIn</a>
+            <a class="btn" href="https://github.com/borjarog"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Borja Rodrigo Garrido</span>
+      <span>Valencia, <span data-l="en">Spain</span><span data-l="es">España</span></span>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
